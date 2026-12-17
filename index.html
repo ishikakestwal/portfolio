@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ishika Kestwal | Cyber Security Student, Portfolio</title>
+  <meta name="description" content="Portfolio of Ishika Kestwal, a B.Tech Computer Science &amp; Engineering (Cyber Security) student at Savitribai Phule Pune University. Projects in network security, cryptography and secure systems.">
+  <meta name="theme-color" content="#05256D">
+  <meta property="og:title" content="Ishika Kestwal | Cyber Security Student">
+  <meta property="og:description" content="B.Tech CSE (Cyber Security) student building secure systems: encrypted ESP32 links, network vulnerability scanners and more.">
+  <meta property="og:type" content="website">
+  <!-- TODO: once deployed, add <meta property="og:url"> and <link rel="canonical"> with your GitHub Pages URL. -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <!-- Inline SVG icon sprite -->
+  <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="1"/><path d="m3 6 9 7 9-7"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s7-6.6 7-12.5A7 7 0 0 0 5 9.5C5 15.4 12 22 12 22z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 64 52"><path d="M3 8a3 3 0 0 1 3-3h17l6 6h29a3 3 0 0 1 3 3v32a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z" fill="#FFDE4E" stroke="#05256D" stroke-width="3" stroke-linejoin="round"/><path d="M3 18h58" stroke="#05256D" stroke-width="3"/><rect x="12" y="24" width="18" height="6" rx="1" fill="#81C4FB" stroke="#05256D" stroke-width="2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10.5" width="16" height="11" rx="1"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 14.5v3"/></g></symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><path d="M12 12 18.5 5.5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></g></symbol>
+    <symbol id="i-health" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 7.5v9M7.5 12h9"/></g></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3.5" width="18" height="17" rx="1"/><path d="M3 8.5h18M9 8.5v12"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 2.5 20 5.5v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 16 16"><path fill="currentColor" d="M7 0h2v3h1v3h3v1h3v2h-3v1h-1v3h1v3h-2v-1H9v-1H7v1H5v1H3v-3h1v-3H3V9H0V7h3V6h3V3h1z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ================= NAVIGATION (inspo 3) ================= -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__logo" href="#home" aria-label="Ishika Kestwal, back to top">
+        <span aria-hidden="true">&lt;/&gt;</span> ISHIKA.K
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bars" aria-hidden="true"></span>
+        <span class="nav__toggle-label">Menu</span>
+      </button>
+      <ul class="nav__links" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li class="nav__cta-item"><a class="nav__cta" href="#contact">Contact me <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO (inspo 2, 3, 5) ================= -->
+    <section class="hero bg-grid" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+
+        <div class="win hero__intro reveal">
+          <div class="win__bar">
+            <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="win__title">C:\ISHIKA\portfolio</span>
+          </div>
+          <div class="win__body">
+            <p class="badge">Hey, I'm Ishika <span aria-hidden="true">👋</span></p>
+            <h1 class="hero__title" id="hero-title">Hello.<br>I'm Ishika.</h1>
+            <p class="hero__role">Cyber Security student <span class="hl">·</span> B.Tech CSE <span class="hl">·</span> SPPU</p>
+            <p class="hero__lead">
+              I'm a third-year Computer Science &amp; Engineering student specialising in Cyber Security.
+              I work on network security, cryptography and secure systems, from encrypted ESP32 links to
+              Python network vulnerability scanners.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn--yellow" href="#projects">View my work <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn" href="#contact">Get in touch <svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></a>
+            </div>
+            <p class="eyebrow">Connect with me</p>
+            <ul class="icon-tiles" role="list">
+              <li><a class="icon-tile" href="https://github.com/ishikakestwal" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+              <li><a class="icon-tile" href="https://www.linkedin.com/in/ishika-k-926b322b0" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+              <li><a class="icon-tile" href="mailto:ishikakestwal27@gmail.com" aria-label="Email ishikakestwal27@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="win win--blue profile-win">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">www.ishika.me</span>
+            </div>
+            <div class="win__body profile-win__body">
+              <div class="avatar-frame">
+                <img src="assets/img/ishika-avatar.webp" width="640" height="640"
+                     alt="Illustrated avatar of Ishika: a smiling young woman with long dark hair, wearing a pink floral shirt and waving hello.">
+              </div>
+            </div>
+          </div>
+
+          <div class="code-card" aria-label="Quick facts, written as code">
+            <pre><code><span class="c-prompt">&gt;</span> <span class="c-key">const</span> ishika = {
+  focus:  <span class="c-str">'Cyber Security'</span>,
+  degree: <span class="c-str">'B.Tech CSE'</span>,
+  cgpa:   <span class="c-num">9.78</span>,
+  stack:  [<span class="c-str">'C++'</span>, <span class="c-str">'Python'</span>, <span class="c-str">'Linux'</span>],
+  based:  <span class="c-str">'Pune, India'</span>
+}<span class="cursor" aria-hidden="true">_</span></code></pre>
+          </div>
+
+          <svg class="pixel-star pixel-star--a" aria-hidden="true"><use href="#i-star"/></svg>
+          <svg class="pixel-star pixel-star--b" aria-hidden="true"><use href="#i-star"/></svg>
+        </div>
+      </div>
+
+      <!-- Quick links as desktop folders (inspo 2 + inspo 5) -->
+      <div class="container">
+        <h2 class="quick__title">Quick links</h2>
+        <ul class="quick" role="list">
+          <li><a class="folder" href="#about"><svg class="folder__icon" aria-hidden="true"><use href="#i-folder"/></svg><span>about</span></a></li>
+          <li><a class="folder" href="#projects"><svg class="folder__icon" aria-hidden="true"><use href="#i-folder"/></svg><span>projects</span></a></li>
+          <li><a class="folder" href="#certifications"><svg class="folder__icon" aria-hidden="true"><use href="#i-folder"/></svg><span>certifications</span></a></li>
+          <li><a class="folder" href="#contact"><svg class="folder__icon" aria-hidden="true"><use href="#i-folder"/></svg><span>contact</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>About me ★</span><span>About me ★</span><span>About me ★</span><span>About me ★</span><span>About me ★</span><span>About me ★</span>
+        <span>About me ★</span><span>About me ★</span><span>About me ★</span><span>About me ★</span><span>About me ★</span><span>About me ★</span>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT (inspo 1 + inspo 4 "player card") ================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="section-head reveal">
+          <p class="section-head__kicker">Level 01</p>
+          <h2 class="section-head__title" id="about-title">Meet the player</h2>
+        </div>
+
+        <div class="about__grid">
+          <article class="win reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">C:\ISHIKA\about.txt</span>
+            </div>
+            <div class="win__body prose">
+              <p>
+                I'm <strong>Ishika Kestwal</strong>, a B.Tech Computer Science &amp; Engineering (Cyber Security)
+                student at <strong>Savitribai Phule Pune University</strong> (2024 – 2028, expected), with a CGPA of
+                <strong>9.78 / 10</strong>.
+              </p>
+              <p>
+                I like working close to the wire: I've built a routerless Layer-2 security gateway that encrypts
+                and replay-protects raw 802.11 frames between ESP32 microcontrollers, and a Python network
+                vulnerability scanner with a Flask interface.
+              </p>
+              <p>
+                Outside the classroom I'm <strong>Vice President of the GHRCEM ACM Student Chapter</strong>, and a member
+                of ACM India and IEEE.
+              </p>
+              <!-- TODO: optionally add a line about your interests, goals or the kind of roles/internships you're looking for. -->
+            </div>
+          </article>
+
+          <aside class="player-card reveal" aria-labelledby="player-title">
+            <div class="player-card__bar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3 class="player-card__title" id="player-title">Hello !!</h3>
+            <dl class="player-card__list">
+              <div><dt>Player</dt><dd>Ishika Kestwal</dd></div>
+              <div><dt>Class</dt><dd>B.Tech CSE (Cyber Security)</dd></div>
+              <div><dt>Level</dt><dd>3rd year · 2024 – 2028</dd></div>
+              <div><dt>Base</dt><dd><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Pune, India</dd></div>
+              <div><dt>Focus</dt><dd>Network security, cryptography &amp; secure systems</dd></div>
+              <div><dt>Guild</dt><dd>VP, GHRCEM ACM Student Chapter</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS (inspo 3 strip + inspo 1 pills/icons) ================= -->
+    <section class="section section--sky" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="strip reveal">
+          <div class="strip__label">
+            <h2 id="skills-title">Skills</h2>
+            <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+          </div>
+          <ul class="strip__items" role="list" aria-label="Programming languages">
+            <li class="lang"><span class="lang__tile" aria-hidden="true">C</span><span>C</span></li>
+            <li class="lang"><span class="lang__tile" aria-hidden="true">C++</span><span>C++</span></li>
+            <li class="lang"><span class="lang__tile" aria-hidden="true">Py</span><span>Python</span></li>
+            <li class="lang"><span class="lang__tile" aria-hidden="true">Jv</span><span>Java</span></li>
+            <li class="lang"><span class="lang__tile" aria-hidden="true">SQL</span><span>SQL</span></li>
+          </ul>
+        </div>
+
+        <div class="skills__grid">
+          <article class="win reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">security_&amp;_networking</span>
+            </div>
+            <div class="win__body">
+              <h3 class="sr-only">Security &amp; Networking</h3>
+              <ul class="tree" role="list">
+                <li>Network vulnerability scanning</li>
+                <li>Socket programming</li>
+                <li>Symmetric-key cryptography</li>
+                <li>Ethical hacking fundamentals</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="win reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">cs_fundamentals</span>
+            </div>
+            <div class="win__body">
+              <h3 class="sr-only">CS Fundamentals</h3>
+              <ul class="pills" role="list">
+                <li>Data Structures &amp; Algorithms</li>
+                <li>DBMS</li>
+                <li>Discrete Mathematics</li>
+                <li>Digital Logic Design</li>
+                <li>Computer Networks</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="win reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">tools_&amp;_platforms</span>
+            </div>
+            <div class="win__body">
+              <h3 class="sr-only">Tools &amp; Platforms</h3>
+              <ul class="pills pills--yellow" role="list">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Linux</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee marquee--yellow" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Projects ★</span><span>Projects ★</span><span>Projects ★</span><span>Projects ★</span><span>Projects ★</span><span>Projects ★</span>
+        <span>Projects ★</span><span>Projects ★</span><span>Projects ★</span><span>Projects ★</span><span>Projects ★</span><span>Projects ★</span>
+      </div>
+    </div>
+
+    <!-- ================= PROJECTS (inspo 5 file windows + inspo 3 cards) ================= -->
+    <section class="section bg-dots" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-head__kicker">Level 02</p>
+          <h2 class="section-head__title" id="projects-title">Featured projects</h2>
+        </div>
+
+        <div class="projects">
+          <!-- Project 1 -->
+          <article class="win project project--featured reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">secure-gateway.cpp</span>
+            </div>
+            <div class="project__media project__media--blue">
+              <svg class="project__icon" aria-hidden="true"><use href="#i-lock"/></svg>
+              <!-- Frame layout taken from the resume: sequence number, dynamic IV, encrypted payload, MAC tag -->
+              <figure class="frame">
+                <div class="frame__row" role="img" aria-label="Diagram of an encrypted frame: sequence number, IV, AES-128-CTR ciphertext and MAC tag.">
+                  <span class="frame__cell">SEQ</span>
+                  <span class="frame__cell">IV</span>
+                  <span class="frame__cell frame__cell--wide">AES-128-CTR payload</span>
+                  <span class="frame__cell frame__cell--mac">MAC</span>
+                </div>
+                <figcaption>ESP-NOW frame: replayed SEQ → rejected</figcaption>
+              </figure>
+            </div>
+            <div class="win__body">
+              <h3 class="project__title">Link-Layer Encryption &amp; Anti-Replay Security Gateway</h3>
+              <ul class="project__points">
+                <li>Designed and built a routerless Layer-2 security gateway between ESP32 microcontrollers using raw 802.11 frames (ESP-NOW), bypassing high-overhead application-layer network stacks.</li>
+                <li>Implemented hardware-accelerated symmetric encryption (AES-128-CTR) via mbedTLS with custom C++ byte-aligned frame structures, dynamic IVs and MAC tags.</li>
+                <li>Developed an anti-replay sliding-window defence using monotonic sequence checking, automatically rejecting intercepted and re-transmitted frames.</li>
+              </ul>
+              <ul class="tags" role="list" aria-label="Technologies">
+                <li>C++</li><li>ESP32</li><li>ESP-NOW</li><li>AES-128-CTR</li><li>mbedTLS</li>
+              </ul>
+              <!-- TODO: replace with the direct repository / demo link for this project. -->
+              <a class="btn btn--small" href="https://github.com/ishikakestwal" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (opens in new tab)</span></a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="win project reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">vuln-scanner.py</span>
+            </div>
+            <div class="project__media project__media--sky">
+              <svg class="project__icon" aria-hidden="true"><use href="#i-radar"/></svg>
+            </div>
+            <div class="win__body">
+              <h3 class="project__title">Network Vulnerability Assessment Tool</h3>
+              <ul class="project__points">
+                <li>Engineered a network vulnerability scanner in Python using raw socket programming to enumerate open ports and exposed services across multiple target hosts in a single run.</li>
+                <li>Built a Flask web interface to launch scans and render structured, human-readable findings, replacing manual command-line reconnaissance.</li>
+                <li>Published and documented on GitHub for reproducible, repeatable scans.</li>
+              </ul>
+              <ul class="tags" role="list" aria-label="Technologies">
+                <li>Python</li><li>Sockets</li><li>Flask</li>
+              </ul>
+              <!-- TODO: replace with the direct repository link (the resume says this project is published on GitHub). -->
+              <a class="btn btn--small" href="https://github.com/ishikakestwal" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (opens in new tab)</span></a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="win project reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">careconnect.html</span>
+            </div>
+            <div class="project__media project__media--yellow">
+              <svg class="project__icon" aria-hidden="true"><use href="#i-health"/></svg>
+            </div>
+            <div class="win__body">
+              <h3 class="project__title">CareConnect: Healthcare Web Application</h3>
+              <ul class="project__points">
+                <li>Built an HTML-based healthcare platform for online consultations and medicine delivery as a first-year project, learning the end-to-end web development lifecycle.</li>
+                <li>Applied Agile practices to plan, iterate on and ship features, structuring the front-end around reusable components.</li>
+              </ul>
+              <ul class="tags" role="list" aria-label="Technologies">
+                <li>HTML</li><li>Agile</li><li>Front-end</li>
+              </ul>
+              <!-- TODO: replace with the direct repository / live demo link. -->
+              <a class="btn btn--small" href="https://github.com/ishikakestwal" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (opens in new tab)</span></a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="win project reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">front-end-clones/</span>
+            </div>
+            <div class="project__media project__media--burgundy">
+              <svg class="project__icon" aria-hidden="true"><use href="#i-layout"/></svg>
+            </div>
+            <div class="win__body">
+              <h3 class="project__title">Front-End Clones: Amazon &amp; VOGUE</h3>
+              <ul class="project__points">
+                <li>Recreated pixel-accurate, responsive front-end clones of Amazon and VOGUE to strengthen UI layout and cross-device rendering fundamentals.</li>
+              </ul>
+              <ul class="tags" role="list" aria-label="Technologies">
+                <li>Front-end</li><li>Responsive UI</li>
+              </ul>
+              <!-- TODO: replace with the direct repository / live demo links. -->
+              <a class="btn btn--small" href="https://github.com/ishikakestwal" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (opens in new tab)</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE & LEADERSHIP (inspo 3 timeline) ================= -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="split reveal">
+          <div class="split__label">
+            <h2 id="experience-title">Experience &amp; leadership</h2>
+            <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg>
+          </div>
+          <ol class="timeline">
+            <li class="timeline__item">
+              <!-- TODO: add the start date of your VP tenure. -->
+              <p class="timeline__meta"><span class="status">Current</span></p>
+              <h3 class="timeline__title">Vice President <span class="dot" aria-hidden="true">•</span> GHRCEM ACM Student Chapter</h3>
+              <p>Currently leading the chapter's new tenure. Organised a hands-on Generative AI workshop where members built vibe-coded projects.</p>
+            </li>
+            <li class="timeline__item">
+              <!-- TODO: add dates for this freelance work. -->
+              <p class="timeline__meta">Independent</p>
+              <h3 class="timeline__title">Freelance Technical &amp; Content Gigs</h3>
+              <ul class="timeline__points">
+                <li>Provided technical support and wrote documentation for a research-marketing effort, turning technical detail into clear, accessible writing.</li>
+                <li>Designed digital content assets for an early-stage startup.</li>
+              </ul>
+            </li>
+            <li class="timeline__item">
+              <p class="timeline__meta">Memberships</p>
+              <h3 class="timeline__title">Member <span class="dot" aria-hidden="true">•</span> ACM India &amp; IEEE</h3>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION (inspo 1 timeline) ================= -->
+    <section class="section section--sky bg-grid-soft" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-head__kicker">Training log</p>
+          <h2 class="section-head__title" id="education-title">Education</h2>
+        </div>
+
+        <div class="edu-line reveal" aria-hidden="true">
+          <div class="edu-line__stop"><span class="edu-line__dot"></span><span class="edu-line__label">ICSE · X</span></div>
+          <div class="edu-line__stop"><span class="edu-line__dot"></span><span class="edu-line__label">ISC · XII</span></div>
+          <div class="edu-line__stop"><span class="edu-line__dot edu-line__dot--now"></span><span class="edu-line__label">B.Tech · 2024</span></div>
+          <div class="edu-line__stop edu-line__stop--future"><span class="edu-line__dot edu-line__dot--future"></span><span class="edu-line__label">2028</span></div>
+        </div>
+
+        <div class="edu__grid">
+          <article class="win win--blue reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">university.log</span>
+            </div>
+            <div class="win__body">
+              <h3 class="edu__school">Savitribai Phule Pune University</h3>
+              <p class="edu__degree">B.Tech, Computer Science &amp; Engineering (Cyber Security)</p>
+              <p class="edu__meta">2024 – 2028 (Expected)</p>
+              <p class="score"><span class="score__label">CGPA</span> <span class="score__value">9.78 / 10.0</span></p>
+              <p class="edu__sub">Key coursework</p>
+              <ul class="pills pills--onblue" role="list">
+                <li>Data Structures &amp; Algorithms</li>
+                <li>DBMS</li>
+                <li>Discrete Mathematics</li>
+                <li>Digital Logic Design</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="win reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">school.log</span>
+            </div>
+            <div class="win__body">
+              <h3 class="edu__school">Mount St. Patrick Academy</h3>
+              <p class="edu__degree">ISC (Class XII) &amp; ICSE (Class X)</p>
+              <!-- TODO (optional): add passing years for Class X and Class XII. -->
+              <div class="score-row">
+                <p class="score"><span class="score__label">Class XII</span> <span class="score__value">92%</span></p>
+                <p class="score"><span class="score__label">Class X</span> <span class="score__value">96%</span></p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS (inspo 5 stacked windows + inspo 3 cert column) ================= -->
+    <section class="section bg-dots" id="certifications" aria-labelledby="cert-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-head__kicker">Achievements unlocked</p>
+          <h2 class="section-head__title" id="cert-title">Certifications &amp; workshops</h2>
+        </div>
+
+        <!-- TODO: add credential / verification links (e.g. Coursera or Credly URLs) and issue dates for each item. -->
+        <ul class="certs" role="list">
+          <li class="win cert reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">google-cybersecurity.cert</span>
+            </div>
+            <div class="win__body cert__body">
+              <svg class="cert__icon" aria-hidden="true"><use href="#i-shield"/></svg>
+              <div>
+                <p class="cert__type">Professional certificate</p>
+                <h3 class="cert__title">Google Cybersecurity Professional Certificate</h3>
+              </div>
+            </div>
+          </li>
+          <li class="win cert reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">palo-alto-cybersecurity.cert</span>
+            </div>
+            <div class="win__body cert__body">
+              <svg class="cert__icon" aria-hidden="true"><use href="#i-shield"/></svg>
+              <div>
+                <p class="cert__type">Professional certificate</p>
+                <h3 class="cert__title">Palo Alto Networks Cybersecurity Professional Certificate</h3>
+              </div>
+            </div>
+          </li>
+          <li class="win cert reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">ethical-hacking@iitb.log</span>
+            </div>
+            <div class="win__body cert__body">
+              <svg class="cert__icon" aria-hidden="true"><use href="#i-radar"/></svg>
+              <div>
+                <p class="cert__type">Workshop</p>
+                <h3 class="cert__title">Ethical Hacking Workshop, IIT Bombay</h3>
+              </div>
+            </div>
+          </li>
+          <li class="win cert reveal">
+            <div class="win__bar">
+              <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="win__title">symmetric-crypto@iith.log</span>
+            </div>
+            <div class="win__body cert__body">
+              <svg class="cert__icon" aria-hidden="true"><use href="#i-lock"/></svg>
+              <div>
+                <p class="cert__type">Summer school</p>
+                <h3 class="cert__title">ACM Summer School on Symmetric-Key Cryptography, IIT Hyderabad</h3>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT (inspo 3 CTA block + inspo 2 icon bar) ================= -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__cta reveal">
+          <p class="badge badge--yellow">Contact</p>
+          <h2 class="contact__title" id="contact-title">Let's build something secure together.</h2>
+          <p class="contact__text">The best way to reach me is by email. You can also find me on LinkedIn and GitHub.</p>
+          <a class="btn btn--yellow" href="mailto:ishikakestwal27@gmail.com">Get in touch <svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></a>
+        </div>
+
+        <div class="win contact__card reveal">
+          <div class="win__bar">
+            <span class="win__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="win__title">C:\ISHIKA\contact</span>
+          </div>
+          <ul class="win__body contact__list" role="list">
+            <li>
+              <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>
+              <a href="mailto:ishikakestwal27@gmail.com">ishikakestwal27@gmail.com</a>
+            </li>
+            <li>
+              <svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg>
+              <a href="https://www.linkedin.com/in/ishika-k-926b322b0" target="_blank" rel="noopener noreferrer">linkedin.com/in/ishika-k-926b322b0<span class="sr-only"> (opens in new tab)</span></a>
+            </li>
+            <li>
+              <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>
+              <a href="https://github.com/ishikakestwal" target="_blank" rel="noopener noreferrer">github.com/ishikakestwal<span class="sr-only"> (opens in new tab)</span></a>
+            </li>
+            <li>
+              <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>
+              <span>Pune, India</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (inspo 3 + inspo 2 icon tiles) ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="nav__logo" href="#home"><span aria-hidden="true">&lt;/&gt;</span> ISHIKA.K</a>
+      <p class="footer__copy">© <span id="year">2026</span> Ishika Kestwal. All rights reserved.</p>
+      <ul class="icon-tiles icon-tiles--small" role="list">
+        <li><a class="icon-tile" href="https://github.com/ishikakestwal" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        <li><a class="icon-tile" href="https://www.linkedin.com/in/ishika-k-926b322b0" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li><a class="icon-tile" href="mailto:ishikakestwal27@gmail.com" aria-label="Email Ishika"><svg aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
